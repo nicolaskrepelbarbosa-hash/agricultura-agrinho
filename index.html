@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AgroVision</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- PARTICULAS -->
+  <div class="particles"></div>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        🌱 AgroVision
+      </div>
+
+      <ul class="menu">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#tecnologia">Tecnologia</a></li>
+        <li><a href="#estatisticas">Estatísticas</a></li>
+        <li><a href="#mapa">Mapa</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <button class="btn-nav">Entrar</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+
+    <div class="hero-text">
+
+      <span class="tag">
+        Agricultura Inteligente
+      </span>
+
+      <h1>
+        O futuro do Agro está conectado à tecnologia
+      </h1>
+
+      <p>
+        Monitoramento inteligente, sustentabilidade, automação
+        agrícola e análise de produtividade em tempo real.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="btn-primary">Explorar</button>
+        <button class="btn-secondary">Ver Soluções</button>
+      </div>
+
+      <!-- STATUS -->
+      <div class="status-box">
+
+        <div class="status-card">
+          <h3 id="hectares">0</h3>
+          <p>Hectares Monitorados</p>
+        </div>
+
+        <div class="status-card">
+          <h3 id="produtividade">0</h3>
+          <p>% Produtividade</p>
+        </div>
+
+        <div class="status-card">
+          <h3 id="clientes">0</h3>
+          <p>Clientes Agro</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- IMAGEM -->
+    <div class="hero-image">
+
+      <div class="circle"></div>
+
+      <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1600&auto=format&fit=crop" alt="Agro">
+
+      <!-- CARDS FLUTUANTES -->
+      <div class="floating-card card-1">
+        🌾 Safra Inteligente
+      </div>
+
+      <div class="floating-card card-2">
+        🚜 Automação Agrícola
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- TECNOLOGIA -->
+  <section class="tech-section" id="tecnologia">
+
+    <div class="section-title">
+      <span>Tecnologia Agro</span>
+      <h2>Inovação no Campo</h2>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png">
+
+        <h3>Drones Inteligentes</h3>
+
+        <p>
+          Monitoramento de plantações em tempo real
+          utilizando IA e sensores avançados.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2909/2909762.png">
+
+        <h3>Irrigação Automática</h3>
+
+        <p>
+          Controle inteligente de água para economia
+          e maior produtividade.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/7656/7656398.png">
+
+        <h3>Sustentabilidade</h3>
+
+        <p>
+          Agricultura moderna com foco em eficiência
+          energética e preservação ambiental.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ESTATÍSTICAS -->
+  <section class="stats-section" id="estatisticas">
+
+    <div class="section-title">
+      <span>Dados Inteligentes</span>
+      <h2>Estatísticas do Agro</h2>
+    </div>
+
+    <div class="chart-container">
+      <canvas id="agroChart"></canvas>
+    </div>
+
+  </section>
+
+  <!-- MINI MAPA -->
+  <section class="map-section" id="mapa">
+
+    <div class="section-title">
+      <span>Monitoramento</span>
+      <h2>Mini Mapa Inteligente</h2>
+    </div>
+
+    <div class="smart-map">
+
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1200&auto=format&fit=crop">
+
+      <!-- PONTOS -->
+      <div class="pulse pulse1"></div>
+      <div class="pulse pulse2"></div>
+      <div class="pulse pulse3"></div>
+
+    </div>
+
+  </section>
+
+  <!-- GALERIA -->
+  <section class="gallery">
+
+    <div class="section-title">
+      <span>Natureza</span>
+      <h2>Galeria Agro</h2>
+    </div>
+
+    <div class="gallery-grid">
+
+      <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=1200&auto=format&fit=crop">
+
+      <img src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?q=80&w=1200&auto=format&fit=crop">
+
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop">
+
+      <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?q=80&w=1200&auto=format&fit=crop">
+
+    </div>
+
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contact" id="contato">
+
+    <div class="section-title">
+      <span>Contato</span>
+      <h2>Fale Conosco</h2>
+    </div>
+
+    <form>
+
+      <input type="text" placeholder="Seu nome">
+
+      <input type="email" placeholder="Seu e-mail">
+
+      <textarea placeholder="Digite sua mensagem"></textarea>
+
+      <button type="submit">
+        Enviar Mensagem
+      </button>
+
+    </form>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 AgroVision — Tecnologia para o Agro Brasileiro 🌱
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+
+    // CONTADORES
+    function animateValue(id, start, end, duration){
+
+      let obj = document.getElementById(id);
+
+      let range = end - start;
+
+      let current = start;
+
+      let increment = end > start ? 1 : -1;
+
+      let stepTime = Math.abs(Math.floor(duration / range));
+
+      let timer = setInterval(() => {
+
+        current += increment;
+
+        obj.textContent = current;
+
+        if(current == end){
+          clearInterval(timer);
+        }
+
+      }, stepTime);
+    }
+
+    animateValue("hectares",0,8500,2000);
+    animateValue("produtividade",0,98,2500);
+    animateValue("clientes",0,1200,3000);
+
+    // GRÁFICO
+    const ctx = document.getElementById('agroChart');
+
+    new Chart(ctx, {
+      type: 'line',
+
+      data: {
+
+        labels: ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun'],
+
+        datasets: [{
+
+          label: 'Produção Agrícola',
+
+          data: [120, 190, 300, 500, 700, 950],
+
+          borderColor: '#00ff88',
+
+          backgroundColor: 'rgba(0,255,136,0.1)',
+
+          borderWidth: 4,
+
+          fill: true,
+
+          tension: 0.4
+        }]
+      },
+
+      options: {
+        responsive: true,
+
+        plugins: {
+          legend: {
+            labels: {
+              color: '#fff'
+            }
+          }
+        },
+
+        scales: {
+
+          y: {
+            ticks: {
+              color: '#fff'
+            }
+          },
+
+          x: {
+            ticks: {
+              color: '#fff'
+            }
+          }
+        }
+      }
+    });
+
+  </script>
+
+</body>
+</html>
